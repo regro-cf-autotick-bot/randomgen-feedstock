@@ -16,7 +16,6 @@ Documentation: https://bashtage.github.io/randomgen
 randomgen supplies many bit generators that can be used with numpy.random.Generator. It
 also supports additional variants of the bit generators included in NumPy.
 
-
 Current build status
 ====================
 
